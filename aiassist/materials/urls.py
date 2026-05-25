@@ -1,7 +1,7 @@
 
 from django.urls import path
-from . import views
+from .views import materials_list
 
 urlpatterns = [
-    path('', views.home)
+    path('', materials_list)
 ]
